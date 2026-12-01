@@ -1,0 +1,136 @@
+// Données extraites du « Daftar At-Tabyeed » — Livre 1, leçons 1 et 2.
+// Chaque entrée garde la vocalisation du cahier.
+
+window.LESSONS = [
+  {
+    id: 1,
+    ar: "التَّحِيَّةُ وَالتَّعَارُفُ",
+    fr: "Salutations & présentations",
+    emoji: "👋",
+    color: "#6C5CE7",
+    nouns: [
+      { ar: "وَحْدَةٌ", pl: ["وَحْدَاتٌ", "وَحَدَاتٌ"], fr: "chapitre, unité", en: "chapter" },
+      { ar: "أُولَى", pl: ["أُولَيَاتٌ", "أُوَلٌ"], fr: "première", en: "first (female)" },
+      { ar: "أَوَّلُ", pl: ["أَوَّلُونَ", "أَوَائِلُ"], fr: "premier", en: "first (male)" },
+      { ar: "تَحِيَّةٌ", pl: ["تَحِيَّاتٌ"], fr: "salutation", en: "greeting" },
+      { ar: "تَعَارُفٌ", pl: ["تَعَارُفَاتٌ"], fr: "faire connaissance", en: "getting to know each other" },
+      { ar: "حِوَارٌ", pl: ["حِوَارَاتٌ"], fr: "dialogue, conversation", en: "conversation" },
+      { ar: "عَرْضٌ", pl: ["عُرُوضٌ"], fr: "présentation", en: "presentation" },
+      { ar: "دَرْسٌ", pl: ["دُرُوسٌ"], fr: "leçon", en: "lesson" },
+      { ar: "خَلِيلٌ", pl: ["أَخِلَّاءُ"], fr: "ami intime", en: "friend",
+        syn: { ar: "صَدِيقٌ", pl: "أَصْدِقَاءُ" }, ant: { ar: "عَدُوٌّ", pl: "أَعْدَاءٌ" } },
+      { ar: "سَلَامٌ", pl: [], fr: "paix", en: "peace", ant: { ar: "حَرْبٌ", pl: "حُرُوبٌ" } },
+      { ar: "عَلَى", pl: [], fr: "sur", en: "on", syn: { ar: "فَوْقَ" }, ant: { ar: "تَحْتَ" } },
+      { ar: "وَ", pl: [], fr: "et", en: "and" },
+      { ar: "اِسْمٌ", pl: ["أَسْمَاءٌ"], fr: "nom", en: "name" },
+      { ar: "كَيْفَ", pl: [], fr: "comment ?", en: "how" },
+      { ar: "حَالٌ", pl: ["أَحْوَالٌ"], fr: "état, condition", en: "condition" },
+      { ar: "حَمْدٌ", pl: [], fr: "louange", en: "praise", syn: { ar: "الثَّنَاءُ عَلَى" }, ant: { ar: "ذَمٌّ" } },
+      { ar: "خَيْرٌ", pl: ["أَخْيَارٌ"], fr: "bien, bon", en: "good", ant: { ar: "شَرٌّ", pl: "أَشْرَارٌ" } },
+      { ar: "بَاكِسْتَانُ", pl: [], fr: "Pakistan", en: "Pakistan" },
+      { ar: "مِنْ", pl: [], fr: "de (provenance)", en: "from" },
+      { ar: "نَعَمْ", pl: [], fr: "oui", en: "yes", ant: { ar: "لَا" } },
+      { ar: "جِنْسِيَّةٌ", pl: ["جِنْسِيَّاتٌ"], fr: "nationalité", en: "nationality" },
+      { ar: "أَهْلٌ", pl: ["أَهَالٍ", "أَهْلُونَ"], fr: "famille, gens", en: "family", syn: { ar: "أُسْرَةٌ", pl: "أُسَرٌ" } },
+      { ar: "سَهْلٌ", pl: [], fr: "facile, aisance", en: "ease", syn: { ar: "يَسِيرٌ" }, ant: { ar: "صَعْبٌ" } },
+      { ar: "مِصْرُ", pl: [], fr: "Égypte", en: "Egypt" },
+      { ar: "مِصْرٌ", pl: ["أَمْصَارٌ"], fr: "territoire, contrée", en: "piece of land", syn: { ar: "أَرْضٌ", pl: "أَرَاضٍ" } },
+      { ar: "سُورِيَا", pl: [], fr: "Syrie", en: "Syria" },
+      { ar: "أَخٌ", pl: ["إِخْوَانٌ", "إِخْوَةٌ"], fr: "frère", en: "brother" },
+      { ar: "مُدَرِّسٌ", pl: ["مُدَرِّسُونَ"], fr: "enseignant", en: "teacher", syn: { ar: "مُعَلِّمٌ", pl: "مُعَلِّمُونَ" } },
+      { ar: "أَيْنَ", pl: [], fr: "où ?", en: "where" },
+      { ar: "تُرْكِيَا", pl: [], fr: "Turquie", en: "Turkey" },
+      { ar: "مُهَنْدِسٌ", pl: ["مُهَنْدِسُونَ"], fr: "ingénieur", en: "engineer" },
+      { ar: "أُخْتٌ", pl: ["أَخَوَاتٌ"], fr: "sœur", en: "sister" },
+      { ar: "طَبِيبَةٌ", pl: ["طَبِيبَاتٌ"], fr: "médecin (femme)", en: "doctor (female)" },
+      { ar: "طَبِيبٌ", pl: ["أَطِبَّاءُ"], fr: "médecin (homme)", en: "doctor (male)" },
+      { ar: "صَدِيقَةٌ", pl: ["صَدِيقَاتٌ"], fr: "amie", en: "friend (female)",
+        syn: { ar: "صَاحِبَةٌ", pl: "صَاحِبَاتٌ" }, ant: { ar: "عَدُوَّةٌ", pl: "أَعْدَاءٌ" } },
+      { ar: "طَالِبَةٌ", pl: ["طَالِبَاتٌ"], fr: "étudiante", en: "student (female)", syn: { ar: "تِلْمِيذَةٌ", pl: "تِلْمِيذَاتٌ" } },
+      { ar: "طَالِبٌ", pl: ["طُلَّابٌ"], fr: "étudiant", en: "student (male)", syn: { ar: "تِلْمِيذٌ", pl: "تَلَامِيذُ" } },
+      { ar: "مَعَ", pl: [], fr: "avec", en: "with" }
+    ],
+    verbs: [
+      { past: "خَلَدَ", harf: "فِي", mud: "يَخْلُدُ", amr: "اُخْلُدْ", masdar: "خُلْدٌ", fail: "خَالِدٌ", maful: "مَخْلُودٌ", fr: "demeurer éternellement", en: "to live eternally" },
+      { past: "نَظَرَ", harf: "إِلَى", mud: "يَنْظُرُ", amr: "اُنْظُرْ", masdar: "نَظَرٌ", fail: "نَاظِرٌ", maful: "مَنْظُورٌ", fr: "regarder", en: "to look" },
+      { past: "اِسْتَمَعَ", harf: "إِلَى", mud: "يَسْتَمِعُ", amr: "اِسْتَمِعْ", masdar: "اِسْتِمَاعٌ", fail: "مُسْتَمِعٌ", maful: "مُسْتَمَعٌ", fr: "écouter", en: "to listen" },
+      { past: "أَعَادَ", harf: "الشَّيْءَ", mud: "يُعِيدُ", amr: "أَعِدْ", masdar: "إِعَادَةٌ", fail: "مُعِيدٌ", maful: "مُعَادٌ", fr: "répéter", en: "to repeat" },
+      { past: "عَرَضَ", harf: "الشَّيْءَ / عَلَيْهِ", mud: "يَعْرِضُ", amr: "اِعْرِضْ", masdar: "عَرْضٌ", fail: "عَارِضٌ", maful: "مَعْرُوضٌ", fr: "présenter", en: "to present itself" },
+      { past: "تَعَارَفَ", harf: "—", mud: "يَتَعَارَفُ", amr: "تَعَارَفْ", masdar: "تَعَارُفٌ", fail: "مُتَعَارِفٌ", maful: "مُتَعَارَفٌ", fr: "faire connaissance", en: "to get to know each other" },
+      { past: "أَثْنَى", harf: "عَلَى", mud: "يُثْنِي", amr: "أَثْنِ", masdar: "إِثْنَاءٌ", fail: "مُثْنٍ", maful: "مُثْنًى", fr: "faire l'éloge", en: "to praise" },
+      { past: "دَرَسَ", harf: "الشَّيْءَ", mud: "يَدْرُسُ", amr: "اُدْرُسْ", masdar: "دَرْسٌ", fail: "دَارِسٌ", maful: "مَدْرُوسٌ", fr: "étudier", en: "to study" },
+      { past: "ذَمَّ", harf: "الشَّيْءَ", mud: "يَذُمُّ", amr: "ذُمَّ - اُذْمُمْ", masdar: "ذَمٌّ", fail: "ذَامٌّ", maful: "مَذْمُومٌ", fr: "blâmer, dénigrer", en: "to defame" }
+    ],
+    expressions: [
+      { ar: "السَّلَامُ عَلَيْكُمْ", fr: "Que la paix soit sur vous", en: "Peace be upon you" },
+      { ar: "وَعَلَيْكُمُ السَّلَامُ", fr: "Et sur vous la paix", en: "And upon you be peace" },
+      { ar: "الحَمْدُ لِلَّهِ", fr: "Louange à Allah", en: "All praise belongs to Allah" },
+      { ar: "أَهْلًا وَسَهْلًا", fr: "Bienvenue", en: "Welcome" },
+      { ar: "مَعَ السَّلَامَةِ", fr: "Au revoir", en: "Goodbye" }
+    ]
+  },
+  {
+    id: 2,
+    ar: "الأُسْرَةُ",
+    fr: "La famille",
+    emoji: "👨‍👩‍👧",
+    color: "#00B894",
+    nouns: [
+      { ar: "صُورَةٌ", pl: ["صُوَرٌ", "صُورَاتٌ"], fr: "image, photo", en: "picture" },
+      { ar: "مَنْ", pl: [], fr: "qui ?", en: "who" },
+      { ar: "وَالِدٌ", pl: ["وَالِدُونَ"], fr: "père", en: "father", syn: { ar: "أَبٌ", pl: "آبَاءٌ" } },
+      { ar: "وَالِدَةٌ", pl: ["وَالِدَاتٌ"], fr: "mère", en: "mother", syn: { ar: "أُمٌّ", pl: "أُمَّهَاتٌ" } },
+      { ar: "مُعَلِّمَةٌ", pl: ["مُعَلِّمَاتٌ"], fr: "enseignante", en: "teacher (female)", syn: { ar: "مُدَرِّسَةٌ", pl: "مُدَرِّسَاتٌ" } },
+      { ar: "جَدٌّ", pl: ["أَجْدَادٌ"], fr: "grand-père", en: "grandfather" },
+      { ar: "جَدَّةٌ", pl: ["جَدَّاتٌ"], fr: "grand-mère", en: "grandmother" },
+      { ar: "شَجَرَةٌ", pl: ["أَشْجَارٌ", "شَجَرَاتٌ"], fr: "arbre", en: "tree" },
+      { ar: "هَلْ", pl: [], fr: "est-ce que ? (question oui/non)", en: "did / does / is / are" },
+      { ar: "رَسُولٌ", pl: ["رُسُلٌ"], fr: "messager", en: "messenger" },
+      { ar: "عَبْدٌ", pl: ["عِبَادٌ"], fr: "serviteur, esclave", en: "slave",
+        syn: { ar: "رَقِيقٌ", pl: "أَرِقَّاءُ" }, ant: { ar: "حُرٌّ", pl: "أَحْرَارٌ" } },
+      { ar: "عَمٌّ", pl: ["أَعْمَامٌ"], fr: "oncle paternel", en: "paternal uncle" },
+      { ar: "عَمَّةٌ", pl: ["عَمَّاتٌ"], fr: "tante paternelle", en: "paternal aunt" },
+      { ar: "اِبْنٌ", pl: ["أَبْنَاءٌ", "بَنُونَ"], fr: "fils", en: "son", syn: { ar: "وَلَدٌ", pl: "أَوْلَادٌ" } },
+      { ar: "اِبْنَةٌ", pl: ["بَنَاتٌ"], fr: "fille (enfant)", en: "daughter", syn: { ar: "بِنْتٌ", pl: "بَنَاتٌ" } },
+      { ar: "أَذَانٌ", pl: [], fr: "appel à la prière", en: "call to prayer" },
+      { ar: "فَجْرٌ", pl: [], fr: "aube", en: "dawn", syn: { ar: "صُبْحٌ", pl: "أَصْبَاحٌ" } },
+      { ar: "أَكْبَرُ", pl: ["أَكَابِرُ"], fr: "plus grand", en: "bigger", ant: { ar: "أَصْغَرُ", pl: "أَصَاغِرُ" } },
+      { ar: "فِي", pl: [], fr: "dans", en: "in" },
+      { ar: "حَمَّامٌ", pl: ["حَمَّامَاتٌ"], fr: "salle de bain", en: "bathroom", syn: { ar: "مِرْحَاضٌ", pl: "مَرَاحِيضُ" } },
+      { ar: "غُرْفَةٌ", pl: ["غُرَفٌ", "غُرُفَاتٌ"], fr: "chambre, pièce", en: "room" },
+      { ar: "قُرْآنٌ", pl: [], fr: "Coran", en: "Qur'an" },
+      { ar: "مُصَلًّى", pl: ["مُصَلَّيَاتٌ"], fr: "lieu de prière", en: "prayer place" },
+      { ar: "مِعْطَفٌ", pl: ["مَعَاطِفُ"], fr: "manteau, veste", en: "jacket" },
+      { ar: "نَظَّارَةٌ", pl: ["نَظَّارَاتٌ"], fr: "lunettes", en: "glasses" },
+      { ar: "مَسْجِدٌ", pl: ["مَسَاجِدُ"], fr: "mosquée", en: "masjid" }
+    ],
+    verbs: [
+      { past: "وَلَدَ", harf: "—", mud: "يَلِدُ", amr: "لِدْ", masdar: "وِلَادَةٌ", fail: "وَالِدٌ", maful: "مَوْلُودٌ", fr: "enfanter, donner naissance", en: "to give birth" },
+      { past: "شَاءَ", harf: "الشَّيْءَ", mud: "يَشَاءُ", amr: "شَأْ", masdar: "مَشِيئَةٌ", fail: "شَاءٍ", maful: "مَشِيءٌ", fr: "vouloir", en: "to will" },
+      { past: "صَلَّى", harf: "الصَّلَاةَ", mud: "يُصَلِّي", amr: "صَلِّ", masdar: "صَلَاةٌ", fail: "مُصَلٍّ", maful: "مُصَلًّى (عَلَيْهِ)", fr: "prier", en: "to pray" },
+      { past: "سَلَّمَ", harf: "عَلَى", mud: "يُسَلِّمُ", amr: "سَلِّمْ", masdar: "تَسْلِيمٌ", fail: "مُسَلِّمٌ", maful: "مُسَلَّمٌ", fr: "saluer", en: "to greet" },
+      { past: "تَوَضَّأَ", harf: "لِـ", mud: "يَتَوَضَّأُ", amr: "تَوَضَّأْ", masdar: "تَوَضُّؤٌ", fail: "مُتَوَضِّئٌ", maful: "مُتَوَضَّأٌ", fr: "faire les ablutions", en: "to perform ablution" },
+      { past: "قَرَأَ", harf: "الشَّيْءَ", mud: "يَقْرَأُ", amr: "اِقْرَأْ", masdar: "قِرَاءَةٌ", fail: "قَارِئٌ", maful: "مَقْرُوءٌ", fr: "lire", en: "to read" },
+      { past: "آمَنَ", harf: "بِـ", mud: "يُؤْمِنُ", amr: "آمِنْ", masdar: "إِيمَانٌ", fail: "مُؤْمِنٌ", maful: "مُؤْمَنٌ", fr: "croire", en: "to believe" },
+      { past: "عَلَّمَ", harf: "الشَّيْءَ", mud: "يُعَلِّمُ", amr: "عَلِّمْ", masdar: "تَعْلِيمٌ", fail: "مُعَلِّمٌ", maful: "مُعَلَّمٌ", fr: "enseigner", en: "to teach" },
+      { past: "طَلَبَ", harf: "الشَّيْءَ", mud: "يَطْلُبُ", amr: "اُطْلُبْ", masdar: "طَلَبٌ", fail: "طَالِبٌ", maful: "مَطْلُوبٌ", fr: "chercher, demander", en: "to seek" },
+      { past: "عَبَدَ", harf: "اللَّهَ", mud: "يَعْبُدُ", amr: "اُعْبُدْ", masdar: "عِبَادَةٌ", fail: "عَابِدٌ", maful: "مَعْبُودٌ", fr: "adorer", en: "to worship" },
+      { past: "أَذَّنَ", harf: "بِـ", mud: "يُؤَذِّنُ", amr: "أَذِّنْ", masdar: "تَأْذِينٌ", fail: "مُؤَذِّنٌ", maful: "مُؤَذَّنٌ", fr: "faire l'appel à la prière", en: "to call for prayer" }
+    ],
+    expressions: [
+      { ar: "مَا شَاءَ اللَّهُ", fr: "Ce qu'Allah a voulu", en: "What Allah has willed" },
+      { ar: "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ", fr: "Que la prière et la paix d'Allah soient sur lui", en: "Allah's peace and blessings be upon him" },
+      { ar: "اللَّهُ أَكْبَرُ", fr: "Allah est le plus grand", en: "Allah is the Greatest" },
+      { ar: "هَيَّا بِنَا", fr: "Allons-y !", en: "Let's go", example: "هَيَّا بِنَا إِلَى المَسْجِدِ" }
+    ]
+  }
+];
+
+window.VERB_FORMS = {
+  mud:    { label: "المُضَارِعُ", fr: "l'inaccompli (présent)" },
+  amr:    { label: "الأَمْرُ", fr: "l'impératif" },
+  masdar: { label: "المَصْدَرُ", fr: "le nom d'action (masdar)" },
+  fail:   { label: "اسْمُ الفَاعِلِ", fr: "le participe actif" },
+  maful:  { label: "اسْمُ المَفْعُولِ", fr: "le participe passif" },
+  harf:   { label: "الحَرْفُ", fr: "la préposition / le complément" }
+};
