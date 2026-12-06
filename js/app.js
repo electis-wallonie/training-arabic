@@ -9,6 +9,10 @@
   const uniq = (a) => [...new Set(a)];
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const AR = (s) => `<span class="ar">${esc(s)}</span>`;
+  const exPlain = (s) => s.replace(/[\[\]]/g, "");
+  const exHtml = (s) => `<span class="ar">${esc(s).replace(/\[(.*?)\]/g, "<mark>$1</mark>")}</span>`;
+  const exCloze = (s) => s.replace(/\[(.*?)\]/, " ـــــــ ");
+  const exPart = (s) => (s.match(/\[(.*?)\]/) || [, s])[1];
   const strip = (s) => s.replace(/[ً-ْٰـ]/g, "").replace(/[أإآ]/g, "ا").trim();
   const todayStr = (d = new Date()) => d.toISOString().slice(0, 10);
 
@@ -90,7 +94,7 @@
     const voices = speechSynthesis.getVoices();
     const v = voices.find((x) => /^ar/i.test(x.lang));
     if (!v && voices.length) toast("Pas de voix arabe installée sur cet appareil 🤷");
-    const u = new SpeechSynthesisUtterance(text.replace(/[\/\-—]/g, " "));
+    const u = new SpeechSynthesisUtterance(text.replace(/[\[\]…]/g, "").replace(/[\/\-—]/g, " "));
     u.lang = v ? v.lang : "ar-SA"; if (v) u.voice = v; u.rate = .8;
     speechSynthesis.cancel(); speechSynthesis.speak(u);
   }
@@ -288,6 +292,63 @@
   };
   GEN.mix = (ls) => [...GEN.meaning(ls), ...GEN.plural(ls), ...GEN.synant(ls), ...GEN.verbs(ls), ...GEN.expr(ls)];
 
+  // ----- Phrases du quotidien (hadrami) -----
+  const PH = window.PHRASES || [];
+  const phAr = (p) => p.ar.replace("…", "");
+  const allEx = PH.flatMap((p) => p.ex.map((e) => ({ ...e, pid: p.id })));
+  const phExplain = (p) => `${AR(p.ar)} <i>(${esc(p.tr)})</i> = <b>${esc(p.en)}</b> · ${esc(p.fr)}`;
+  GEN.phrases = () => {
+    const qs = [];
+    PH.forEach((p) => {
+      const others = PH.filter((o) => o.id !== p.id);
+      qs.push({ key: `ph:${p.id}`, kind: "Phrase · حضرمي", ph: true,
+        prompt: "Que veut dire cette phrase ?", big: p.ar, speak: p.ar,
+        ...makeOpts(p.en, others.map((o) => o.en), [], false), explain: phExplain(p) });
+      qs.push({ key: `ph:${p.id}`, kind: "Phrase · حضرمي", ph: true,
+        prompt: "Comment le dire en hadrami ?", bigFr: p.en, sub: p.fr,
+        ...makeOpts(p.ar, others.map((o) => o.ar), [], true), explain: phExplain(p) });
+      p.ex.forEach((e) => {
+        const otherEx = allEx.filter((x) => x.pid !== p.id);
+        qs.push({ key: `ph:${p.id}`, kind: "Exemple · مِثَال", ph: true,
+          prompt: "Que veut dire cet exemple ?", big: exPlain(e.ar), speak: exPlain(e.ar),
+          ...makeOpts(e.en, otherEx.map((x) => x.en), [], false),
+          explain: `${exHtml(e.ar)}<br><b>${esc(e.en)}</b> · ${esc(e.fr)}` });
+      });
+    });
+    return qs;
+  };
+  GEN.cloze = () => {
+    const qs = [];
+    PH.forEach((p) => {
+      const own = p.ex.map((e) => exPart(e.ar)).concat(phAr(p));
+      const pool = PH.filter((o) => o.id !== p.id).map(phAr);
+      p.ex.forEach((e) => {
+        qs.push({ key: `ph:${p.id}`, kind: "Texte à trous ✍️", ph: true,
+          prompt: "Complète la phrase", big: exCloze(e.ar), sub: e.en,
+          ...makeOpts(exPart(e.ar), pool, own, true),
+          explain: `${exHtml(e.ar)}<br><b>${esc(e.en)}</b> · ${esc(e.fr)}` });
+      });
+    });
+    return qs;
+  };
+  GEN.listen = () => {
+    const qs = [];
+    PH.forEach((p) => {
+      qs.push({ key: `ph:${p.id}`, kind: "Écoute 🎧", ph: true, listen: true, label: p.ar,
+        prompt: "Écoute et choisis ce que tu entends", speak: p.ar,
+        ...makeOpts(p.ar, PH.filter((o) => o.id !== p.id).map((o) => o.ar), [], true), explain: phExplain(p) });
+      p.ex.forEach((e) => {
+        const t = exPlain(e.ar);
+        qs.push({ key: `ph:${p.id}`, kind: "Écoute 🎧", ph: true, listen: true, label: t,
+          prompt: "Écoute et choisis ce que tu entends", speak: t,
+          ...makeOpts(t, allEx.filter((x) => x.pid !== p.id).map((x) => exPlain(x.ar)), [], true),
+          explain: `${exHtml(e.ar)}<br><b>${esc(e.en)}</b> · ${esc(e.fr)}` });
+      });
+    });
+    return qs;
+  };
+  GEN.phrasesAll = () => [...GEN.phrases(), ...GEN.cloze()];
+
   // Mastery: Leitner boxes 0..5
   const box = (k) => S.mastery[k] || 0;
   function updateMastery(k, ok) {
@@ -331,7 +392,9 @@
     { id: "streak3", ic: "📅", name: "Régulier", desc: "3 jours d'affilée" },
     { id: "xp1000", ic: "💎", name: "Millier", desc: "Atteins 1000 XP" },
     { id: "m1", ic: "👋", name: "Maître · Leçon 1", desc: "80 % de maîtrise de la leçon 1" },
-    { id: "m2", ic: "👨‍👩‍👧", name: "Maître · Leçon 2", desc: "80 % de maîtrise de la leçon 2" }
+    { id: "m2", ic: "👨‍👩‍👧", name: "Maître · Leçon 2", desc: "80 % de maîtrise de la leçon 2" },
+    { id: "hadrami", ic: "🌴", name: "Ḥaḍramī", desc: "80 % de maîtrise des phrases du quotidien" },
+    { id: "learn21", ic: "🗣️", name: "Bavard", desc: "Marque toutes les phrases comme apprises" }
   ];
   function checkBadges(ctx = {}) {
     const got = [];
@@ -346,6 +409,8 @@
     if (S.xp >= 1000) give("xp1000");
     if (lessonMastery(1) >= 80) give("m1");
     if (lessonMastery(2) >= 80) give("m2");
+    if (PH.length && modeMastery("phrasesAll") >= 80) give("hadrami");
+    if (PH.length && (S.learned || []).length >= PH.length) give("learn21");
     save();
     return got;
   }
@@ -370,11 +435,12 @@
     if (cleanup) { cleanup(); cleanup = null; }
     confettiStop = true;
     window.scrollTo({ top: 0 });
-    ({ home: renderHome, quiz: startQuiz, chrono: () => startQuiz("mix", true), pairs: startPairs, flash: startFlash, lex: renderLex }[view] || renderHome)(arg);
+    ({ home: renderHome, quiz: startQuiz, chrono: (m) => startQuiz(GEN[m] ? m : "mix", true), pairs: startPairs, flash: startFlash, lex: renderLex, phrases: renderPhrases }[view] || renderHome)(arg);
   }
 
   // ---------- Home ----------
   function renderHome() {
+    const tab = S.tab || "cours";
     const li = levelInfo(S.xp);
     const dx = todayXP(), pct = Math.min(1, dx / DAILY_GOAL);
     const C = 2 * Math.PI * 36;
@@ -385,14 +451,14 @@
     app.innerHTML = `
     <section class="hero fade-in">
       <div class="hero-main">
-        <div class="eyebrow">Livre 1 · Leçons 1 & 2</div>
-        <h1>Révise ton arabe <span class="hl">en jouant</span>.</h1>
-        <p>Vocabulaire, pluriels, synonymes, conjugaison et expressions du دَفْتَرُ التَّبْيِيضِ. Chaque bonne réponse te rapporte de l'XP.</p>
+        <div class="eyebrow">${tab === "phrases" ? "Phrases du quotidien · حضرمي" : "Livre 1 · Leçons 1 & 2"}</div>
+        <h1>${tab === "phrases" ? `Parle comme <span class="hl">au Hadramaout</span>.` : `Révise ton arabe <span class="hl">en jouant</span>.`}</h1>
+        <p>${tab === "phrases" ? "Des phrases utiles tous les jours, avec des exemples, des quiz et l'audio. Chaque bonne réponse te rapporte de l'XP." : "Vocabulaire, pluriels, synonymes, conjugaison et expressions du دَفْتَرُ التَّبْيِيضِ. Chaque bonne réponse te rapporte de l'XP."}</p>
         <div class="lvl-row"><span>Niveau ${li.level} · ${titleFor(li.level)}</span><span>${li.cur} / ${li.need} XP</span></div>
         <div class="bar"><i style="width:${(li.cur / li.need) * 100}%"></i></div>
         <div class="btn-row">
-          <button class="btn" data-go="quiz" data-mode="mix">▶ Jouer maintenant</button>
-          <button class="btn ghost" data-go="chrono">⏱️ Défi chrono</button>
+          <button class="btn" data-go="quiz" data-mode="${tab === "phrases" ? "phrasesAll" : "mix"}">▶ Jouer maintenant</button>
+          <button class="btn ghost" data-go="chrono" data-mode="${tab === "phrases" ? "phrasesAll" : "mix"}">⏱️ Défi chrono</button>
         </div>
       </div>
       <div class="hero-side">
@@ -411,6 +477,11 @@
       </div>
     </section>
 
+    <div class="tabs" role="tablist">
+      <button class="tab ${tab === "cours" ? "on" : ""}" data-tab="cours" role="tab">📚 Cours <small>Leçons 1 & 2</small></button>
+      <button class="tab ${tab === "phrases" ? "on" : ""}" data-tab="phrases" role="tab">🌴 Phrases du quotidien <small>حضرمي</small></button>
+    </div>
+    ${tab === "phrases" ? phrasesHub() : `
     <div class="section-h"><div><h2>Leçons</h2><p>Choisis ce que tu veux réviser (une ou les deux).</p></div></div>
     <div class="lessons">
       ${LESSONS.map((l) => {
@@ -439,7 +510,7 @@
           ${mm !== null ? `<div class="mini-bar" style="margin-top:14px"><i style="width:${mm}%"></i></div>` : ""}
         </button>`;
       }).join("")}
-    </div>
+    </div>`}
 
     <div class="section-h"><div><h2>Badges</h2><p>${S.badges.length} / ${BADGES.length} débloqués</p></div></div>
     <div class="badges">
@@ -448,6 +519,7 @@
     <p class="foot">Contenu : Daftar At-Tabyeed, Livre 1 (Andalus Institute) · Progression sauvegardée sur cet appareil · <a href="#" id="reset">Réinitialiser</a></p>
     `;
 
+    app.querySelectorAll(".tab[data-tab]").forEach((b) => b.onclick = () => { sfx.tap(); S.tab = b.dataset.tab; save(); renderHome(); });
     app.querySelectorAll("[data-lesson]").forEach((b) => b.onclick = () => {
       sfx.tap();
       const v = b.dataset.lesson;
@@ -465,6 +537,85 @@
       e.preventDefault();
       if (confirm("Effacer toute ta progression (XP, badges, maîtrise) ?")) { S = JSON.parse(JSON.stringify(defaults)); save(); refreshTop(); renderHome(); }
     };
+  }
+
+  // ---------- Phrases ----------
+  const PH_MODES = [
+    { go: "phrases", ic: "🗣️", bg: "#C6F432", name: "Apprendre", desc: "Les 21 phrases avec 3 exemples chacune, et l'audio.", featured: true, tag: "Start" },
+    { go: "quiz", mode: "phrases", ic: "💡", bg: "#ECE8FF", name: "Quiz phrases", desc: "Phrase ↔ traduction, et le sens des exemples." },
+    { go: "quiz", mode: "cloze", ic: "✍️", bg: "#FFF1D6", name: "Textes à trous", desc: "Retrouve la phrase qui manque dans l'exemple." },
+    { go: "quiz", mode: "listen", ic: "🎧", bg: "#E0F2FE", name: "Écoute", desc: "Écoute l'audio et choisis ce que tu entends." },
+    { go: "chrono", mode: "phrasesAll", ic: "⏱️", bg: "#FFE8E5", name: "Chrono phrases", desc: "60 secondes pour enchaîner un max de phrases.", tag: "Défi" }
+  ];
+  function phrasesHub() {
+    const learned = (S.learned || []).length;
+    const m = modeMastery("phrasesAll");
+    return `
+    <div class="ph-banner fade-in">
+      <div><div class="eyebrow">Dialecte du Hadramaout · اللَّهْجَة الحَضْرَمِيَّة</div>
+      <h3>${PH.length} phrases pour la vie de tous les jours</h3>
+      <p>Chaque phrase a 3 exemples dans des situations différentes, avec la traduction en anglais et en français et l'audio.</p></div>
+      <div class="ph-stats"><div><b>${learned}/${PH.length}</b><small>apprises</small></div><div><b>${m}%</b><small>maîtrise</small></div></div>
+    </div>
+    <div class="section-h"><div><h2>Modes</h2><p>Les phrases que tu rates reviennent plus souvent.</p></div></div>
+    <div class="modes">
+      ${PH_MODES.map((x) => {
+        const mm = x.mode && GEN[x.mode] ? modeMastery(x.mode) : null;
+        return `<button class="mode ${x.featured ? "featured" : ""}" data-go="${x.go}" ${x.mode ? `data-mode="${x.mode}"` : ""}>
+          ${x.tag ? `<span class="tag">${x.tag}</span>` : ""}
+          <div><span class="ic" style="background:${x.bg}">${x.ic}</span><h4>${x.name}</h4><p>${x.desc}</p></div>
+          ${mm !== null ? `<div class="mini-bar" style="margin-top:14px"><i style="width:${mm}%"></i></div>` : ""}
+        </button>`;
+      }).join("")}
+    </div>`;
+  }
+
+  function renderPhrases() {
+    S.learned = S.learned || [];
+    app.innerHTML = `<div class="fade-in">
+      <div class="q-top"><button class="q-close" id="q-close">←</button>
+        <h2 style="margin:0;font-family:var(--display);letter-spacing:-.02em;flex:1">Phrases du quotidien 🌴</h2>
+        <span class="stat">${S.learned.length}/${PH.length} ✓</span></div>
+      <p style="color:var(--ink-2);margin:-8px 0 18px">Touche 🔊 pour écouter. Les mots surlignés montrent la phrase dans chaque exemple. La voix est celle de ton appareil, donc l'accent n'est pas hadrami.</p>
+      <div class="ph-list">
+      ${PH.map((p) => {
+        const ok = S.learned.includes(p.id);
+        return `<article class="ph-card ${ok ? "done" : ""}" id="ph-${p.id}">
+          <header>
+            <span class="ph-num">${p.id}</span>
+            <div class="ph-main"><div class="ar ph-ar">${esc(p.ar)}</div><div class="ph-tr">${esc(p.tr)}</div></div>
+            <button class="speak-inline" data-say="${esc(p.ar)}" aria-label="Écouter">🔊</button>
+          </header>
+          <div class="ph-trans"><b>${esc(p.en)}</b><span>${esc(p.fr)}</span></div>
+          ${p.note ? `<div class="ph-note">💡 ${esc(p.note)}</div>` : ""}
+          <ol class="ph-ex">
+            ${p.ex.map((e) => `<li><button class="speak-inline sm" data-say="${esc(exPlain(e.ar))}" aria-label="Écouter">🔊</button>
+              <div><div class="ph-ex-ar">${exHtml(e.ar)}</div><div class="ph-ex-en">${esc(e.en)}</div><div class="ph-ex-fr">${esc(e.fr)}</div></div></li>`).join("")}
+          </ol>
+          <button class="btn ${ok ? "white" : "primary"} block ph-learn" data-id="${p.id}">${ok ? "✓ Apprise" : "Je la connais"}</button>
+        </article>`;
+      }).join("")}
+      </div>
+      <div class="res-actions" style="margin-top:20px"><button class="btn white" data-go2="home">🏠 Accueil</button><button class="btn" data-go2="quiz">▶ Quiz phrases</button></div>
+    </div>`;
+    $("#q-close").onclick = () => go("home");
+    app.querySelectorAll("[data-say]").forEach((b) => b.onclick = () => speak(b.dataset.say));
+    app.querySelectorAll("[data-go2]").forEach((b) => b.onclick = () => go(b.dataset.go2, "phrases"));
+    app.querySelectorAll(".ph-learn").forEach((b) => b.onclick = () => {
+      const id = +b.dataset.id;
+      if (S.learned.includes(id)) S.learned = S.learned.filter((x) => x !== id);
+      else {
+        S.learned.push(id); sfx.good(); addXP(5); floatXP(5, b);
+        S.mastery[`ph:${id}`] = Math.max(box(`ph:${id}`), 2);
+        const nb = checkBadges();
+        nb.forEach((x) => { toast(`${x.ic} Nouveau badge : ${x.name}`); confetti(); });
+      }
+      save();
+      const card = $("#ph-" + id), ok = S.learned.includes(id);
+      card.classList.toggle("done", ok);
+      b.className = `btn ${ok ? "white" : "primary"} block ph-learn`; b.textContent = ok ? "✓ Apprise" : "Je la connais";
+      $(".q-top .stat").textContent = `${S.learned.length}/${PH.length} ✓`;
+    });
   }
 
   // ---------- Quiz ----------
@@ -489,9 +640,10 @@
       app.innerHTML = `<div class="quiz fade-in">${header()}
         <div class="q-meta"><span class="q-kind">${q.kind}</span>${st.combo >= 2 ? `<span class="combo" id="combo">🔥 x${st.combo}</span>` : ""}</div>
         <div class="q-card">
-          ${q.speak ? `<button class="speak" id="speak" aria-label="Écouter">🔊</button>` : ""}
+          ${q.speak && !q.listen ? `<button class="speak" id="speak" aria-label="Écouter">🔊</button>` : ""}
           <p class="q-prompt">${q.prompt}</p>
-          ${q.big ? `<div class="q-big ar">${esc(q.big)}</div>` : `<div class="q-big fr">${esc(q.bigFr)}</div>`}
+          ${q.listen ? `<button class="play" id="play" aria-label="Écouter">▶</button>` :
+            q.big ? `<div class="q-big ar ${q.big.length > 16 ? "long" : ""}">${esc(q.big)}</div>` : `<div class="q-big fr">${esc(q.bigFr)}</div>`}
           ${q.sub ? `<div class="q-sub">${esc(q.sub)}</div>` : ""}
         </div>
         <div class="options">
@@ -500,7 +652,8 @@
       </div>
       <div class="sheet" id="sheet"></div>`;
       $("#q-close").onclick = () => { if (confirm("Quitter la partie ? Ton XP gagné est conservé.")) finish(true); };
-      if (q.speak) $("#speak").onclick = () => speak(q.speak);
+      if (q.speak && !q.listen) $("#speak").onclick = () => speak(q.speak);
+      if (q.listen) { $("#play").onclick = () => speak(q.speak); setTimeout(() => speak(q.speak), 250); }
       app.querySelectorAll(".opt").forEach((b) => b.onclick = () => answer(+b.dataset.k));
     }
 
@@ -617,7 +770,7 @@
       <h2>${title}</h2><p>${sub}</p>
       <div class="kpis">${kpis.map(([a, b, c]) => `<div class="kpi ${c}"><small>${a}</small><b>${b}</b></div>`).join("")}</div>
       ${badges.length ? `<div class="new-badges">${badges.map((b) => `<div class="new-badge">${b.ic} Nouveau badge : ${b.name}</div>`).join("")}</div>` : ""}
-      ${rev.length ? `<div class="review"><h3>À revoir (${rev.length})</h3>${rev.map((q) => `<div class="rev-item"><span>${q.big ? AR(q.big) : esc(q.bigFr)}</span><span>${q.optAr ? AR(q.answer) : `<b>${esc(q.answer)}</b>`}</span></div>`).join("")}</div>` : ""}
+      ${rev.length ? `<div class="review"><h3>À revoir (${rev.length})</h3>${rev.map((q) => `<div class="rev-item"><span>${q.label ? AR(q.label) : q.big ? AR(q.big) : esc(q.bigFr)}</span><span>${q.optAr ? AR(q.answer) : `<b>${esc(q.answer)}</b>`}</span></div>`).join("")}</div>` : ""}
       <div class="res-actions"><button class="btn white" id="home">🏠 Accueil</button><button class="btn" id="again">↻ Rejouer</button></div>
     </div>`;
     $("#home").onclick = () => go("home");

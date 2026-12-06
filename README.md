@@ -5,6 +5,11 @@ Web app de quiz gamifiés pour réviser les **leçons 1 et 2** du *Daftar At-Tab
 - **Leçon 1 · التَّحِيَّةُ وَالتَّعَارُفُ** — salutations & présentations
 - **Leçon 2 · الأُسْرَةُ** — la famille
 
+## Onglet « Phrases du quotidien » 🌴
+
+21 phrases de tous les jours en **dialecte hadrami** (Hadramaout), chacune avec 3 exemples (anglais + français) et l'audio (voix de l'appareil).
+Modes : Apprendre, Quiz phrases, Textes à trous, Écoute, Chrono phrases. Données dans `js/phrases.js`.
+
 ## Modes de jeu
 
 | Mode | Contenu |

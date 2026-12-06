@@ -342,6 +342,50 @@ main { max-width: 1040px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 40px) 8
 .verb-table td.ar { font-size: 21px; }
 .table-scroll { overflow-x: auto; border-radius: 18px; }
 
+/* Tabs */
+.tabs { display: flex; gap: 8px; padding: 6px; background: var(--card); border: 1px solid var(--line); border-radius: 20px; margin: 6px 0 4px; box-shadow: var(--shadow); }
+.tab { flex: 1; padding: 13px 14px; border-radius: 15px; font-weight: 700; font-size: 15px; color: var(--ink-2); display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; transition: background .15s; }
+.tab small { font-weight: 600; font-size: 12px; color: var(--muted); }
+.tab.on { background: var(--ink); color: #fff; }
+.tab.on small { color: var(--lime); }
+@media (max-width: 520px) { .tab { font-size: 13.5px; padding: 11px 8px; } }
+
+/* Phrases */
+.ph-banner { margin-top: 18px; background: var(--ink); color: #fff; border-radius: 26px; padding: 24px; display: flex; gap: 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; position: relative; overflow: hidden; }
+.ph-banner::after { content: "🌴"; position: absolute; right: -14px; bottom: -30px; font-size: 140px; opacity: .08; }
+.ph-banner h3 { font-family: var(--display); font-size: 26px; margin: 8px 0 6px; letter-spacing: -.02em; }
+.ph-banner p { margin: 0; opacity: .75; max-width: 52ch; line-height: 1.5; font-size: 14.5px; }
+.ph-stats { display: flex; gap: 10px; position: relative; z-index: 1; }
+.ph-stats div { background: var(--lime); color: var(--lime-ink); border-radius: 18px; padding: 12px 16px; text-align: center; min-width: 92px; }
+.ph-stats b { display: block; font-family: var(--display); font-size: 24px; }
+.ph-stats small { font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.ph-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+@media (max-width: 420px) { .ph-list { grid-template-columns: 1fr; } }
+.ph-card { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; transition: border-color .2s; }
+.ph-card.done { border-color: var(--green); }
+.ph-card header { display: flex; align-items: center; gap: 12px; }
+.ph-num { width: 32px; height: 32px; border-radius: 10px; background: var(--primary-soft); color: var(--primary); font-weight: 800; display: grid; place-items: center; font-size: 13px; flex: none; }
+.ph-card.done .ph-num { background: var(--green); color: #fff; }
+.ph-main { flex: 1; text-align: right; }
+.ph-ar { font-size: 32px; line-height: 1.5; }
+.ph-tr { color: var(--muted); font-size: 13px; font-style: italic; }
+.ph-trans { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; background: var(--bg); border-radius: 14px; }
+.ph-trans span { color: var(--ink-2); font-size: 14px; }
+.ph-note { font-size: 13px; color: #6B4E00; background: #FFF6DC; border-radius: 12px; padding: 8px 12px; line-height: 1.45; }
+.ph-ex { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.ph-ex li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px dashed var(--line); border-radius: 14px; }
+.ph-ex li > div { flex: 1; text-align: right; }
+.ph-ex-ar { font-size: 22px; line-height: 1.6; }
+.ph-ex-en { font-size: 13.5px; font-weight: 600; text-align: left; }
+.ph-ex-fr { font-size: 13px; color: var(--muted); text-align: left; }
+mark { background: var(--lime); color: var(--lime-ink); border-radius: 6px; padding: 0 .15em; }
+.speak-inline { width: 40px; height: 40px; border-radius: 12px; background: var(--primary-soft); display: grid; place-items: center; font-size: 17px; flex: none; }
+.speak-inline.sm { width: 32px; height: 32px; font-size: 14px; border-radius: 10px; }
+.speak-inline:active { transform: scale(.92); }
+.play { width: 96px; height: 96px; border-radius: 50%; background: var(--primary); color: var(--lime); font-size: 38px; margin: 10px auto 4px; display: grid; place-items: center; box-shadow: 0 5px 0 var(--ink); padding-left: 6px; }
+.play:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--ink); }
+.q-big.long { font-size: clamp(26px, 6vw, 38px); }
+
 /* Toast */
 .toast {
   position: fixed; left: 50%; top: 80px; transform: translate(-50%, -20px); opacity: 0; z-index: 50;
