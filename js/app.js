@@ -107,7 +107,8 @@
     const voices = speechSynthesis.getVoices();
     const v = voices.find((x) => /^ar/i.test(x.lang));
     if (!v && voices.length) toast("Pas de voix arabe installée sur cet appareil 🤷");
-    const u = new SpeechSynthesisUtterance(sayText(text));
+    // Point final + espace : laisse à la voix le temps de finir le dernier son (sinon certains moteurs le coupent).
+    const u = new SpeechSynthesisUtterance(sayText(text).trim().replace(/[؟?!.،]*$/, (p) => (p || "") + " . "));
     u.lang = v ? v.lang : "ar-SA"; if (v) u.voice = v; u.rate = .8;
     speechSynthesis.cancel(); speechSynthesis.speak(u);
   }
