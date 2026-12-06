@@ -1,0 +1,1486 @@
+{
+ "fe9cb754": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "وَحْدَةٌ"
+ },
+ "bf1992d4": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "وَحْدَاتٌ"
+ },
+ "6637ddd0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "وَحَدَاتٌ"
+ },
+ "96fac392": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أُولَى"
+ },
+ "981447fa": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أُولَيَاتٌ"
+ },
+ "2f63aa61": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أُوَلٌ"
+ },
+ "f727750c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَوَّلُ"
+ },
+ "e6e6cf90": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَوَّلُونَ"
+ },
+ "4ca9ecf4": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَوَائِلُ"
+ },
+ "e7fc63a2": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَحِيَّةٌ"
+ },
+ "e2dd76e6": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَحِيَّاتٌ"
+ },
+ "2ccfd82a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَعَارُفٌ"
+ },
+ "ae17f3df": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَعَارُفَاتٌ"
+ },
+ "ab8113aa": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "حِوَارٌ"
+ },
+ "59494a5f": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "حِوَارَاتٌ"
+ },
+ "70fbcc77": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَرْضٌ"
+ },
+ "23547fa5": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عُرُوضٌ"
+ },
+ "d9db8b84": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "دَرْسٌ"
+ },
+ "8281d926": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "دُرُوسٌ"
+ },
+ "c3964f39": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "خَلِيلٌ"
+ },
+ "8a6fce84": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَخِلَّاءُ"
+ },
+ "0e6b586b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صَدِيقٌ"
+ },
+ "49b207ad": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَصْدِقَاءُ"
+ },
+ "f8bbdb7b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَدُوٌّ"
+ },
+ "1b7e35da": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَعْدَاءٌ"
+ },
+ "04c6a2ce": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "سَلَامٌ"
+ },
+ "76e97985": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "حَرْبٌ"
+ },
+ "55fe47c7": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "حُرُوبٌ"
+ },
+ "d3a6301b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَلَى"
+ },
+ "74a101f0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "فَوْقَ"
+ },
+ "3f8624ba": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَحْتَ"
+ },
+ "7ded2b3b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "وَ"
+ },
+ "e80d1c9a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اِسْمٌ"
+ },
+ "fed0887a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَسْمَاءٌ"
+ },
+ "b7fc660f": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "كَيْفَ"
+ },
+ "7dba7157": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "حَالٌ"
+ },
+ "1d67e34e": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَحْوَالٌ"
+ },
+ "c466bdc6": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "حَمْدٌ"
+ },
+ "17156113": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "الثَّنَاءُ عَلَى"
+ },
+ "b9894ec1": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "ذَمٌّ"
+ },
+ "3f53dee0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "خَيْرٌ"
+ },
+ "217b77f4": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَخْيَارٌ"
+ },
+ "91234631": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "شَرٌّ"
+ },
+ "e161c01f": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَشْرَارٌ"
+ },
+ "e13834bc": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "بَاكِسْتَانُ"
+ },
+ "830bdbf0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مِنْ"
+ },
+ "0f5c09c9": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "نَعَمْ"
+ },
+ "98ce86c0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "لَا"
+ },
+ "083d9c30": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "جِنْسِيَّةٌ"
+ },
+ "011dd5e0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "جِنْسِيَّاتٌ"
+ },
+ "8b09b789": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَهْلٌ"
+ },
+ "be326711": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَهَالٍ"
+ },
+ "57107c0c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَهْلُونَ"
+ },
+ "e580eaf0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أُسْرَةٌ"
+ },
+ "f7b074ab": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أُسَرٌ"
+ },
+ "806accb9": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "سَهْلٌ"
+ },
+ "0fee0acd": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَسِيرٌ"
+ },
+ "3e67c6f5": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صَعْبٌ"
+ },
+ "c2774c87": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مِصْرُ"
+ },
+ "c3774e1a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مِصْرٌ"
+ },
+ "838a82fc": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَمْصَارٌ"
+ },
+ "c9a556ed": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَرْضٌ"
+ },
+ "40c90179": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَرَاضٍ"
+ },
+ "b875b4e9": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "سُورِيَا"
+ },
+ "0e5f3f66": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَخٌ"
+ },
+ "6f7ff1cd": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "إِخْوَانٌ"
+ },
+ "4e844edf": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "إِخْوَةٌ"
+ },
+ "7c20775f": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُدَرِّسٌ"
+ },
+ "12a82f62": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُدَرِّسُونَ"
+ },
+ "2299e458": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُعَلِّمٌ"
+ },
+ "dbe28b8b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُعَلِّمُونَ"
+ },
+ "5746fd7c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَيْنَ"
+ },
+ "113831ab": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تُرْكِيَا"
+ },
+ "7abeebe0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُهَنْدِسٌ"
+ },
+ "bee84803": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُهَنْدِسُونَ"
+ },
+ "cff29d1d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أُخْتٌ"
+ },
+ "a9d09c19": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَخَوَاتٌ"
+ },
+ "ef9955d1": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "طَبِيبَةٌ"
+ },
+ "a8faf2cf": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "طَبِيبَاتٌ"
+ },
+ "fa4c427a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "طَبِيبٌ"
+ },
+ "6fb9422d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَطِبَّاءُ"
+ },
+ "2e2cf0ec": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صَدِيقَةٌ"
+ },
+ "82f116dc": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صَدِيقَاتٌ"
+ },
+ "f3d3901d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صَاحِبَةٌ"
+ },
+ "465e78cb": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صَاحِبَاتٌ"
+ },
+ "8b50c3e0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَدُوَّةٌ"
+ },
+ "3f482c1a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "طَالِبَةٌ"
+ },
+ "2302f88e": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "طَالِبَاتٌ"
+ },
+ "24552775": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تِلْمِيذَةٌ"
+ },
+ "12b4c0d3": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تِلْمِيذَاتٌ"
+ },
+ "fb26f2d5": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "طَالِبٌ"
+ },
+ "ed628029": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "طُلَّابٌ"
+ },
+ "31aa7616": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تِلْمِيذٌ"
+ },
+ "ed68070c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَلَامِيذُ"
+ },
+ "b2170ac5": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَعَ"
+ },
+ "2c3b023a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "خَلَدَ"
+ },
+ "fed78dda": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَخْلُدُ"
+ },
+ "95faea6f": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اُخْلُدْ"
+ },
+ "24433f3b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "خُلْدٌ"
+ },
+ "8f8eb7b9": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "خَالِدٌ"
+ },
+ "7a6123b6": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَخْلُودٌ"
+ },
+ "dcf8e470": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "نَظَرَ"
+ },
+ "d0d0b154": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَنْظُرُ"
+ },
+ "9617a3fd": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اُنْظُرْ"
+ },
+ "def8e796": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "نَظَرٌ"
+ },
+ "a541e1d3": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "نَاظِرٌ"
+ },
+ "3a9b8a14": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَنْظُورٌ"
+ },
+ "a3dcb3cf": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اِسْتَمَعَ"
+ },
+ "1a3931d5": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَسْتَمِعُ"
+ },
+ "65038c91": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اِسْتَمِعْ"
+ },
+ "f3871dd6": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اِسْتِمَاعٌ"
+ },
+ "c9d750b8": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُسْتَمِعٌ"
+ },
+ "d7117d2e": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُسْتَمَعٌ"
+ },
+ "63286a9d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَعَادَ"
+ },
+ "f99621f5": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يُعِيدُ"
+ },
+ "4f0a73e4": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَعِدْ"
+ },
+ "bc299f2c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "إِعَادَةٌ"
+ },
+ "43b69b19": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُعِيدٌ"
+ },
+ "a9c16ac8": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُعَادٌ"
+ },
+ "d6639389": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَرَضَ"
+ },
+ "bd33bd4c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَعْرِضُ"
+ },
+ "68403498": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اِعْرِضْ"
+ },
+ "8109ec78": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَارِضٌ"
+ },
+ "6af77f05": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَعْرُوضٌ"
+ },
+ "9fed2743": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَعَارَفَ"
+ },
+ "b6767584": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَتَعَارَفُ"
+ },
+ "9bed20f7": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَعَارَفْ"
+ },
+ "9781a8d3": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُتَعَارِفٌ"
+ },
+ "253dca71": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُتَعَارَفٌ"
+ },
+ "92d3cb6c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَثْنَى"
+ },
+ "311d7471": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يُثْنِي"
+ },
+ "5c14acf3": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَثْنِ"
+ },
+ "30483107": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "إِثْنَاءٌ"
+ },
+ "2027231d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُثْنٍ"
+ },
+ "0d9730c6": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُثْنًى"
+ },
+ "f89afff6": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "دَرَسَ"
+ },
+ "bcf0e18e": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَدْرُسُ"
+ },
+ "2d54d4fb": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اُدْرُسْ"
+ },
+ "ccef3d8b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "دَارِسٌ"
+ },
+ "379df8f2": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَدْرُوسٌ"
+ },
+ "ed90286f": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "ذَمَّ"
+ },
+ "de5137b7": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَذُمُّ"
+ },
+ "6d9fb2d0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "ذُمَّ   اُذْمُمْ"
+ },
+ "34196bcc": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "ذَامٌّ"
+ },
+ "45fb148d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَذْمُومٌ"
+ },
+ "69526e77": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "السَّلَامُ عَلَيْكُمْ"
+ },
+ "4d5fbea0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "وَعَلَيْكُمُ السَّلَامُ"
+ },
+ "a7eac9ca": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "الحَمْدُ لِلَّهِ"
+ },
+ "1bcba499": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَهْلًا وَسَهْلًا"
+ },
+ "9b37d515": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَعَ السَّلَامَةِ"
+ },
+ "baaee3a9": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صُورَةٌ"
+ },
+ "85a4b34e": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صُوَرٌ"
+ },
+ "49ac66d7": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صُورَاتٌ"
+ },
+ "fb1d6c82": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَنْ"
+ },
+ "b2857043": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "وَالِدٌ"
+ },
+ "b45d8a8e": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "وَالِدُونَ"
+ },
+ "6a5e0168": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَبٌ"
+ },
+ "2f1ea019": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "آبَاءٌ"
+ },
+ "db206b64": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "وَالِدَةٌ"
+ },
+ "1b453484": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "وَالِدَاتٌ"
+ },
+ "f731e07d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أُمٌّ"
+ },
+ "d37b583d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أُمَّهَاتٌ"
+ },
+ "c931aa3b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُعَلِّمَةٌ"
+ },
+ "d6fe38bd": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُعَلِّمَاتٌ"
+ },
+ "7c17e218": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُدَرِّسَةٌ"
+ },
+ "4d854298": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُدَرِّسَاتٌ"
+ },
+ "86fce29f": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "جَدٌّ"
+ },
+ "9ee9a103": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَجْدَادٌ"
+ },
+ "d142b98c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "جَدَّةٌ"
+ },
+ "53b3ac7c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "جَدَّاتٌ"
+ },
+ "0a39549b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "شَجَرَةٌ"
+ },
+ "7c4567b0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَشْجَارٌ"
+ },
+ "94263d9d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "شَجَرَاتٌ"
+ },
+ "9d647792": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "هَلْ"
+ },
+ "aea8adf8": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "رَسُولٌ"
+ },
+ "227ff41b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "رُسُلٌ"
+ },
+ "d5a2aaa3": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَبْدٌ"
+ },
+ "d8bb51e8": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عِبَادٌ"
+ },
+ "56f9aa3c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "رَقِيقٌ"
+ },
+ "d5b024b1": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَرِقَّاءُ"
+ },
+ "1e0c4f23": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "حُرٌّ"
+ },
+ "8cde9850": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَحْرَارٌ"
+ },
+ "6c202282": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَمٌّ"
+ },
+ "dea4c764": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَعْمَامٌ"
+ },
+ "02090b51": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَمَّةٌ"
+ },
+ "1112734f": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَمَّاتٌ"
+ },
+ "c815ab1e": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اِبْنٌ"
+ },
+ "22d6fe7e": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَبْنَاءٌ"
+ },
+ "e16c2944": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "بَنُونَ"
+ },
+ "4f12ee4a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "وَلَدٌ"
+ },
+ "ac11ddea": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَوْلَادٌ"
+ },
+ "239c4a5d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اِبْنَةٌ"
+ },
+ "c0f95e12": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "بَنَاتٌ"
+ },
+ "13e31e77": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "بِنْتٌ"
+ },
+ "b5ed5599": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَذَانٌ"
+ },
+ "13ef2f19": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "فَجْرٌ"
+ },
+ "604e03e6": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صُبْحٌ"
+ },
+ "36e73fcf": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَصْبَاحٌ"
+ },
+ "b2e0fb63": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَكْبَرُ"
+ },
+ "3e104e1a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَكَابِرُ"
+ },
+ "98e5555f": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَصْغَرُ"
+ },
+ "8ab4c55a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَصَاغِرُ"
+ },
+ "bd15607a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "فِي"
+ },
+ "a8387704": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "حَمَّامٌ"
+ },
+ "ed91f1b1": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "حَمَّامَاتٌ"
+ },
+ "cc66911b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مِرْحَاضٌ"
+ },
+ "ff8f6410": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَرَاحِيضُ"
+ },
+ "e5a9e783": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "غُرْفَةٌ"
+ },
+ "16712ba4": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "غُرَفٌ"
+ },
+ "c0255b64": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "غُرُفَاتٌ"
+ },
+ "b56a3707": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "قُرْآنٌ"
+ },
+ "272259b5": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُصَلًّى"
+ },
+ "ac945a6a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُصَلَّيَاتٌ"
+ },
+ "3a519c53": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مِعْطَفٌ"
+ },
+ "2142a275": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَعَاطِفُ"
+ },
+ "f2f754f5": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "نَظَّارَةٌ"
+ },
+ "e5e5b953": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "نَظَّارَاتٌ"
+ },
+ "ec3fe4e4": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَسْجِدٌ"
+ },
+ "cb1aab3a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَسَاجِدُ"
+ },
+ "4d12eb24": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "وَلَدَ"
+ },
+ "4f9c26c3": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَلِدُ"
+ },
+ "31ffbf90": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "لِدْ"
+ },
+ "4f1c74e4": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "وِلَادَةٌ"
+ },
+ "0418600c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَوْلُودٌ"
+ },
+ "9ef8a6d7": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "شَاءَ"
+ },
+ "7440aa50": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَشَاءُ"
+ },
+ "23ec2aca": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "شَأْ"
+ },
+ "6b30ab45": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَشِيئَةٌ"
+ },
+ "9ff8a86a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "شَاءٍ"
+ },
+ "22243311": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَشِيءٌ"
+ },
+ "c5b9f03a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صَلَّى"
+ },
+ "4f9d51e6": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يُصَلِّي"
+ },
+ "849d92bd": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صَلِّ"
+ },
+ "480e369c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صَلَاةٌ"
+ },
+ "f8fb73b4": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُصَلٍّ"
+ },
+ "661c9596": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُصَلًّى (عَلَيْهِ)"
+ },
+ "4d38a1c6": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "سَلَّمَ"
+ },
+ "08dbf766": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يُسَلِّمُ"
+ },
+ "52ad2dd0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "سَلِّمْ"
+ },
+ "6d43b5f7": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَسْلِيمٌ"
+ },
+ "2e2d65f2": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُسَلِّمٌ"
+ },
+ "4b1969d8": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُسَلَّمٌ"
+ },
+ "251c5fd7": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَوَضَّأَ"
+ },
+ "4262af48": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَتَوَضَّأُ"
+ },
+ "291c6623": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَوَضَّأْ"
+ },
+ "d0d08fe7": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَوَضُّؤٌ"
+ },
+ "1271c68a": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُتَوَضِّئٌ"
+ },
+ "5b9b5fe5": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُتَوَضَّأٌ"
+ },
+ "382c2c3f": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "قَرَأَ"
+ },
+ "3d7072f4": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَقْرَأُ"
+ },
+ "7c0fc72c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اِقْرَأْ"
+ },
+ "203a4faf": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "قِرَاءَةٌ"
+ },
+ "89c81e51": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "قَارِئٌ"
+ },
+ "9f5e8637": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَقْرُوءٌ"
+ },
+ "0d4cc4fe": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "آمَنَ"
+ },
+ "55fd0f7e": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يُؤْمِنُ"
+ },
+ "47aa2550": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "آمِنْ"
+ },
+ "796d0b6c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "إِيمَانٌ"
+ },
+ "fea95d5c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُؤْمِنٌ"
+ },
+ "93070776": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُؤْمَنٌ"
+ },
+ "bf007384": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَلَّمَ"
+ },
+ "da7a9f7c": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يُعَلِّمُ"
+ },
+ "46ca09da": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَلِّمْ"
+ },
+ "c2024911": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَعْلِيمٌ"
+ },
+ "2f737472": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُعَلَّمٌ"
+ },
+ "1b2f92c4": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "طَلَبَ"
+ },
+ "a13f2cec": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَطْلُبُ"
+ },
+ "4740a60d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اُطْلُبْ"
+ },
+ "1d2f95ea": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "طَلَبٌ"
+ },
+ "11d50b42": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَطْلُوبٌ"
+ },
+ "b4a4307d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَبَدَ"
+ },
+ "82b6acad": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يَعْبُدُ"
+ },
+ "f6e15a70": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اُعْبُدْ"
+ },
+ "30b9e08b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عِبَادَةٌ"
+ },
+ "31ee8740": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "عَابِدٌ"
+ },
+ "0a70a08f": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَعْبُودٌ"
+ },
+ "4ed06185": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَذَّنَ"
+ },
+ "e60817f8": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "يُؤَذِّنُ"
+ },
+ "9a02400b": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "أَذِّنْ"
+ },
+ "677252b8": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "تَأْذِينٌ"
+ },
+ "8eac17c0": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُؤَذِّنٌ"
+ },
+ "3613f862": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مُؤَذَّنٌ"
+ },
+ "3731b191": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "مَا شَاءَ اللَّهُ"
+ },
+ "2953f8d5": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
+ },
+ "18395309": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "اللَّهُ أَكْبَرُ"
+ },
+ "43c12c6d": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "هَيَّا بِنَا"
+ },
+ "f09469ab": {
+  "voice": "ar-SA-HamedNeural",
+  "text": "هَيَّا بِنَا إِلَى المَسْجِدِ"
+ },
+ "c6e713cf": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "بَغَيْتْ"
+ },
+ "9385683b": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "بَغَيْتْ شَاهِي بِالحَلِيبْ"
+ },
+ "0d0f596a": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "بَغَيْتْ أَسِيرْ السُّوقْ الحِينْ"
+ },
+ "ec92d608": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "بَغَيْتْ أَكَلِّمَكْ فِي شِي مُهِمّ"
+ },
+ "27e21ebf": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا بَغَيْتْ"
+ },
+ "71b9bacd": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا بَغَيْتْ سُكَّرْ فِي الشَّاهِي"
+ },
+ "c0e8efec": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا بَغَيْتْ أَسِيرْ اليَوْمْ، أَنَا تَعْبَانْ"
+ },
+ "1fcc028c": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "شُكْرًا، مَا بَغَيْتْ شِي"
+ },
+ "35aa0664": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِيشْ بَغَيْتْ؟"
+ },
+ "be65dbc9": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِيشْ بَغَيْتْ تَاكُلْ اليَوْمْ؟"
+ },
+ "ab3e0a05": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِيشْ بَغَيْتْ مِنْ السُّوقْ؟"
+ },
+ "5369468f": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "قُلْ لِي، وِيشْ بَغَيْتْ؟"
+ },
+ "32c44bb8": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا فَهِمْتْ"
+ },
+ "12385fdc": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "سَامِحْنِي، مَا فَهِمْتْ"
+ },
+ "cc1bdc60": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا فَهِمْتْ وِيشْ قَالْ الأُسْتَاذْ"
+ },
+ "e2fe9a57": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا فَهِمْتْ الدَّرْسْ حَقّ اليَوْمْ"
+ },
+ "8383d51f": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا دَرَيْتْ"
+ },
+ "1fd0e9e6": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا دَرَيْتْ وِينْ المِفْتَاحْ"
+ },
+ "0bf03f76": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا دَرَيْتْ، اِسْأَلْ أَبُوي"
+ },
+ "75388062": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا دَرَيْتْ مَتَى بَا يِجِي"
+ },
+ "e5845950": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "عِيدْهَا مَرَّة ثَانْيَة"
+ },
+ "62ec8a69": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا سِمِعْتْ، عِيدْهَا مَرَّة ثَانْيَة"
+ },
+ "15df0d3e": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "عِيدْهَا مَرَّة ثَانْيَة بِشْوَيشْ"
+ },
+ "a064f447": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "الرَّقْمْ حَقَّكْ؟ عِيدْهْ مَرَّة ثَانْيَة"
+ },
+ "b30f6635": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "تِكَلَّمْ عَلَى مَهْلَكْ"
+ },
+ "a6f371f7": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "تِكَلَّمْ عَلَى مَهْلَكْ، أَنَا أَتْعَلَّمْ عَرَبِي"
+ },
+ "c2b16ce8": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "تِكَلَّمْ عَلَى مَهْلَكْ يَا خُوي، مَا فَهِمْتْ"
+ },
+ "e10762cc": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "لَو سَمَحْتْ، تِكَلَّمْ عَلَى مَهْلَكْ"
+ },
+ "aa5f0b95": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِينْ أَنْتْ؟"
+ },
+ "10e6ce2c": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِينْ أَنْتْ؟ أَنَا أَنْتَظِرَكْ عِنْدْ المَسْجِدْ"
+ },
+ "3282953b": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِينْ أَنْتْ الحِينْ؟"
+ },
+ "c1abd28e": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "يَا خُوي وِينْ أَنْتْ؟ كُذْ تَأَخَّرْتْ"
+ },
+ "87783afc": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "أَنَا فِي الطَّرِيقْ"
+ },
+ "84ff9dc8": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "أَنَا فِي الطَّرِيقْ، خَمْسْ دَقَايِقْ وَأَوْصَلْ"
+ },
+ "9cbc0429": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "لَا تِقْلَقْ، أَنَا فِي الطَّرِيقْ"
+ },
+ "b98c99a2": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "أَنَا فِي الطَّرِيقْ لِلْبَيْتْ"
+ },
+ "027ae5e2": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "كُذْ وَصَلْتْ"
+ },
+ "c46902ac": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "كُذْ وَصَلْتْ، وِينْ أَنْتْ؟"
+ },
+ "fa7248e0": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "كُذْ وَصَلْتْ البَيْتْ، الحَمْدُ لِلَّهْ"
+ },
+ "501ffb27": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "اِنْزِلْ، كُذْ وَصَلْتْ عِنْدْ البَابْ"
+ },
+ "3d6d5f75": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "بَا أَتْأَخَّرْ شُوَيَّة"
+ },
+ "b3b86951": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "سَامِحْنِي، بَا أَتْأَخَّرْ شُوَيَّة اليَوْمْ"
+ },
+ "568775b2": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "بَا أَتْأَخَّرْ شُوَيَّة، الطَّرِيقْ زَحْمَة"
+ },
+ "52e1313e": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "قُلْ لِلأُسْتَاذْ بَا أَتْأَخَّرْ شُوَيَّة"
+ },
+ "c682dab8": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "اِصْبِرْ شُوَيَّة"
+ },
+ "bc59e71a": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "اِصْبِرْ شُوَيَّة، بَا أَجِي مَعَكْ"
+ },
+ "c993211b": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "اِصْبِرْ شُوَيَّة، الأَكْلْ بَا يِجْهَزْ"
+ },
+ "ccd419de": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "اِصْبِرْ شُوَيَّة يَا خُوي، أَنَا مَشْغُولْ"
+ },
+ "ee1752e2": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "اِتَّصِلْ لِي"
+ },
+ "6ad387da": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "اِتَّصِلْ لِي لَا وَصَلْتْ"
+ },
+ "32634c93": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "اِتَّصِلْ لِي بَعْدْ المَغْرِبْ"
+ },
+ "6134f982": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا مَعِي رَصِيدْ، اِتَّصِلْ لِي أَنْتْ"
+ },
+ "b7a58235": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "بِكَمْ ذَا؟"
+ },
+ "548a6040": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "بِكَمْ ذَا القَمِيصْ؟"
+ },
+ "86375fba": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "بِكَمْ ذَا العَسَلْ الدَّوْعَنِي؟"
+ },
+ "bfb72d47": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "بِكَمْ ذَا كِيلُو التَّمْرْ؟"
+ },
+ "793614a7": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "غَالِي كِثِيرْ"
+ },
+ "0d1ead23": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "لَا، ذَا غَالِي كِثِيرْ"
+ },
+ "1c683735": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "غَالِي كِثِيرْ، نَقِّصْ شُوَيَّة"
+ },
+ "86a7f70c": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "العَسَلْ غَالِي كِثِيرْ ذِي السَّنَة"
+ },
+ "a2e9d896": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "يِصْلَحْ؟"
+ },
+ "8ddbeb0e": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "يِصْلَحْ أَجْلِسْ هِنَا؟"
+ },
+ "450c0af6": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "يِصْلَحْ أَسِيرْ مَعَكْ؟"
+ },
+ "e9db4b17": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "يِصْلَحْ كِذَا وَلَّا لَا؟"
+ },
+ "3e88496e": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "تِقْدَرْ تِسَاعِدْنِي؟"
+ },
+ "ba847b29": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "لَو سَمَحْتْ، تِقْدَرْ تِسَاعِدْنِي؟"
+ },
+ "6ddc10ba": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "تِقْدَرْ تِسَاعِدْنِي أَشِلّ الشَّنْطَة؟"
+ },
+ "d6baf63f": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "تِقْدَرْ تِسَاعِدْنِي فِي الوَاجِبْ؟"
+ },
+ "96c447c4": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِيشْ تِسَوِّي؟"
+ },
+ "1a61cfec": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِيشْ تِسَوِّي الحِينْ؟"
+ },
+ "a4cbef00": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِيشْ تِسَوِّي هِنَا؟"
+ },
+ "babc9af4": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِيشْ تِسَوِّي بُكْرَة؟"
+ },
+ "12929dec": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِيشْ حَصَلْ؟"
+ },
+ "46b8d966": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِيشْ حَصَلْ؟ لَيْشْ تَأَخَّرْتْ؟"
+ },
+ "37e38f30": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وِيشْ حَصَلْ فِي البَيْتْ؟"
+ },
+ "24035fb9": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "وَجْهَكْ مِتْغَيِّرْ، وِيشْ حَصَلْ؟"
+ },
+ "0889caf9": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا عَلَيْهْ"
+ },
+ "7800bb80": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا عَلَيْهْ، مَرَّة ثَانْيَة"
+ },
+ "bf9483c4": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "مَا عَلَيْهْ يَا خُوي، مَا صَارْ شِي"
+ },
+ "b1023963": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "كَسَرْتْ الكَاسْ؟ مَا عَلَيْهْ"
+ },
+ "3ae23bc5": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "سَامِحْنِي"
+ },
+ "5680aeaf": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "سَامِحْنِي، مَا قَصَدْتْ"
+ },
+ "25c68705": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "سَامِحْنِي عَلَى التَّأْخِيرْ"
+ },
+ "9bb5fc24": {
+  "voice": "ar-YE-SalehNeural",
+  "text": "سَامِحْنِي يَا أُمِّي"
+ }
+}
