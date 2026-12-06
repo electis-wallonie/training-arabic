@@ -99,7 +99,9 @@
       .replace(/(^|[\s،؟])شْ/g, "$1شُ")
       .replace(/(^|[\s،؟])([\u0621-\u064A])\u0652/g, "$1$2\u0650")
       .replace(/(\S+?)([\u064E\u0651]+)\u0647(?=$|[\s،؟!.])/g, (m, w, v) => (/^(ال|لِ)?ل/.test(w.replace(/[\u064B-\u0652]/g, "")) && /لل$/.test(w.replace(/[\u064B-\u0652]/g, "")) ? m : w + v + "\u0629")) // sauf « الله »
-      .replace(/[\/\-—]/g, " ");
+      .replace(/[\/\-—]/g, " ")
+      // Soukoun explicite sur une consonne finale sans voyelle (ex. بَغَيْت → بَغَيْتْ) : la voix la prononce nettement.
+      .replace(/([بتثجحخدذرزسشصضطظعغفقكلمنه])(?=$|[\s،؟!.])/g, "$1\u0652");
   }
   window.__sayText = sayText;
   function speak(text) {

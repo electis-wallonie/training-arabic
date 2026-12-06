@@ -1,5 +1,5 @@
 // Service worker : permet d'utiliser l'app hors connexion.
-const CACHE = "tabyeed-v5";
+const CACHE = "tabyeed-v6";
 const FILES = ["./", "index.html", "css/style.css", "js/data.js", "js/phrases.js", "js/app.js",
   "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png"];
 
