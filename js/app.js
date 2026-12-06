@@ -89,12 +89,25 @@
   };
 
   // ---------- TTS ----------
+  // Adapte l'écriture dialectale pour la synthèse vocale (l'affichage ne change pas) :
+  // « با » détaché du verbe, voyelle ajoutée sur une première lettre sans voyelle, ه final → ة.
+  function sayText(t) {
+    return t.replace(/[\[\]…]/g, "")
+      .replace(/بَاتْأَخَّر/g, "بَا أَتْأَخَّر")
+      .replace(/بَاجِي/g, "بَا أَجِي")
+      .replace(/تْأَخَّرْت/g, "تَأَخَّرْت")
+      .replace(/(^|[\s،؟])شْ/g, "$1شُ")
+      .replace(/(^|[\s،؟])([\u0621-\u064A])\u0652/g, "$1$2\u0650")
+      .replace(/(\S+?)([\u064E\u0651]+)\u0647(?=$|[\s،؟!.])/g, (m, w, v) => (/^(ال|لِ)?ل/.test(w.replace(/[\u064B-\u0652]/g, "")) && /لل$/.test(w.replace(/[\u064B-\u0652]/g, "")) ? m : w + v + "\u0629")) // sauf « الله »
+      .replace(/[\/\-—]/g, " ");
+  }
+  window.__sayText = sayText;
   function speak(text) {
     if (!("speechSynthesis" in window)) return toast("La synthèse vocale n'est pas dispo sur ce navigateur");
     const voices = speechSynthesis.getVoices();
     const v = voices.find((x) => /^ar/i.test(x.lang));
     if (!v && voices.length) toast("Pas de voix arabe installée sur cet appareil 🤷");
-    const u = new SpeechSynthesisUtterance(text.replace(/[\[\]…]/g, "").replace(/[\/\-—]/g, " "));
+    const u = new SpeechSynthesisUtterance(sayText(text));
     u.lang = v ? v.lang : "ar-SA"; if (v) u.voice = v; u.rate = .8;
     speechSynthesis.cancel(); speechSynthesis.speak(u);
   }
