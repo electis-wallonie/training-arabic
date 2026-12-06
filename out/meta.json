@@ -1,0 +1,530 @@
+{
+ "out/SalehNeural_bghyt_plain.mp3": {
+  "text": "مَا بَغَيْت",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْت",
+    "offset": 0.1,
+    "duration": 1.7972222
+   }
+  ]
+ },
+ "out/SalehNeural_bghyt_sukun.mp3": {
+  "text": "مَا بَغَيْتْ",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْتْ",
+    "offset": 0.1,
+    "duration": 1.7972222
+   }
+  ]
+ },
+ "out/SalehNeural_bghyt_damma.mp3": {
+  "text": "مَا بَغَيْتُ",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْتُ",
+    "offset": 0.1,
+    "duration": 1.8666667
+   }
+  ]
+ },
+ "out/SalehNeural_bghyt_nodiac.mp3": {
+  "text": "ما بغيت",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "ما بغيت",
+    "offset": 0.1,
+    "duration": 1.8527778
+   }
+  ]
+ },
+ "out/SalehNeural_bghyt_comma.mp3": {
+  "text": "مَا بَغَيْت،",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْت،",
+    "offset": 0.1,
+    "duration": 1.95
+   }
+  ]
+ },
+ "out/SalehNeural_bghyt_excl.mp3": {
+  "text": "مَا بَغَيْت!",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْت!",
+    "offset": 0.1,
+    "duration": 1.825
+   }
+  ]
+ },
+ "out/SalehNeural_bghyt_next_ya.mp3": {
+  "text": "مَا بَغَيْت يَا",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْت يَا",
+    "offset": 0.1,
+    "duration": 2.075
+   }
+  ]
+ },
+ "out/SalehNeural_bghyt_next_wa.mp3": {
+  "text": "مَا بَغَيْت وَاللّٰه",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْت وَاللّٰه",
+    "offset": 0.1,
+    "duration": 2.1583333
+   }
+  ]
+ },
+ "out/SalehNeural_fhmt_plain.mp3": {
+  "text": "مَا فَهِمْت",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْت",
+    "offset": 0.1,
+    "duration": 1.8388889
+   }
+  ]
+ },
+ "out/SalehNeural_fhmt_sukun.mp3": {
+  "text": "مَا فَهِمْتْ",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْتْ",
+    "offset": 0.1,
+    "duration": 1.8111111
+   }
+  ]
+ },
+ "out/SalehNeural_fhmt_damma.mp3": {
+  "text": "مَا فَهِمْتُ",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْتُ",
+    "offset": 0.1,
+    "duration": 1.8388889
+   }
+  ]
+ },
+ "out/SalehNeural_fhmt_nodiac.mp3": {
+  "text": "ما فهمت",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "ما فهمت",
+    "offset": 0.1,
+    "duration": 1.8388889
+   }
+  ]
+ },
+ "out/SalehNeural_fhmt_comma.mp3": {
+  "text": "مَا فَهِمْت،",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْت،",
+    "offset": 0.1,
+    "duration": 1.9638889
+   }
+  ]
+ },
+ "out/SalehNeural_fhmt_excl.mp3": {
+  "text": "مَا فَهِمْت!",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْت!",
+    "offset": 0.1,
+    "duration": 1.7694444
+   }
+  ]
+ },
+ "out/SalehNeural_fhmt_next_ya.mp3": {
+  "text": "مَا فَهِمْت يَا",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْت يَا",
+    "offset": 0.1,
+    "duration": 2.0472222
+   }
+  ]
+ },
+ "out/SalehNeural_fhmt_next_wa.mp3": {
+  "text": "مَا فَهِمْت وَاللّٰه",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْت وَاللّٰه",
+    "offset": 0.1,
+    "duration": 2.1722222
+   }
+  ]
+ },
+ "out/SalehNeural_wslt_plain.mp3": {
+  "text": "كُذ وَصَلْت",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْت",
+    "offset": 0.1,
+    "duration": 1.7416667
+   }
+  ]
+ },
+ "out/SalehNeural_wslt_sukun.mp3": {
+  "text": "كُذ وَصَلْتْ",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْتْ",
+    "offset": 0.1,
+    "duration": 1.7416667
+   }
+  ]
+ },
+ "out/SalehNeural_wslt_damma.mp3": {
+  "text": "كُذ وَصَلْتُ",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْتُ",
+    "offset": 0.1,
+    "duration": 1.8111111
+   }
+  ]
+ },
+ "out/SalehNeural_wslt_nodiac.mp3": {
+  "text": "كذ وصلت",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كذ وصلت",
+    "offset": 0.1,
+    "duration": 1.825
+   }
+  ]
+ },
+ "out/SalehNeural_wslt_comma.mp3": {
+  "text": "كُذ وَصَلْت،",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْت،",
+    "offset": 0.1,
+    "duration": 1.8388889
+   }
+  ]
+ },
+ "out/SalehNeural_wslt_excl.mp3": {
+  "text": "كُذ وَصَلْت!",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْت!",
+    "offset": 0.1,
+    "duration": 1.7
+   }
+  ]
+ },
+ "out/SalehNeural_wslt_next_ya.mp3": {
+  "text": "كُذ وَصَلْت يَا",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْت يَا",
+    "offset": 0.1,
+    "duration": 2.0194444
+   }
+  ]
+ },
+ "out/SalehNeural_wslt_next_wa.mp3": {
+  "text": "كُذ وَصَلْت وَاللّٰه",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْت وَاللّٰه",
+    "offset": 0.1,
+    "duration": 2.1027778
+   }
+  ]
+ },
+ "out/MaryamNeural_bghyt_plain.mp3": {
+  "text": "مَا بَغَيْت",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْت",
+    "offset": 0.1,
+    "duration": 1.854762
+   }
+  ]
+ },
+ "out/MaryamNeural_bghyt_sukun.mp3": {
+  "text": "مَا بَغَيْتْ",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْتْ",
+    "offset": 0.1,
+    "duration": 1.854762
+   }
+  ]
+ },
+ "out/MaryamNeural_bghyt_damma.mp3": {
+  "text": "مَا بَغَيْتُ",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْتُ",
+    "offset": 0.1,
+    "duration": 1.8944445
+   }
+  ]
+ },
+ "out/MaryamNeural_bghyt_nodiac.mp3": {
+  "text": "ما بغيت",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "ما بغيت",
+    "offset": 0.1,
+    "duration": 1.7753969
+   }
+  ]
+ },
+ "out/MaryamNeural_bghyt_comma.mp3": {
+  "text": "مَا بَغَيْت،",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْت،",
+    "offset": 0.1,
+    "duration": 1.8415345
+   }
+  ]
+ },
+ "out/MaryamNeural_bghyt_excl.mp3": {
+  "text": "مَا بَغَيْت!",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْت!",
+    "offset": 0.1,
+    "duration": 1.854762
+   }
+  ]
+ },
+ "out/MaryamNeural_bghyt_next_ya.mp3": {
+  "text": "مَا بَغَيْت يَا",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْت يَا",
+    "offset": 0.1,
+    "duration": 2.1325398
+   }
+  ]
+ },
+ "out/MaryamNeural_bghyt_next_wa.mp3": {
+  "text": "مَا بَغَيْت وَاللّٰه",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا بَغَيْت وَاللّٰه",
+    "offset": 0.1,
+    "duration": 2.1986774
+   }
+  ]
+ },
+ "out/MaryamNeural_fhmt_plain.mp3": {
+  "text": "مَا فَهِمْت",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْت",
+    "offset": 0.1,
+    "duration": 1.8150794
+   }
+  ]
+ },
+ "out/MaryamNeural_fhmt_sukun.mp3": {
+  "text": "مَا فَهِمْتْ",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْتْ",
+    "offset": 0.1,
+    "duration": 1.8679895
+   }
+  ]
+ },
+ "out/MaryamNeural_fhmt_damma.mp3": {
+  "text": "مَا فَهِمْتُ",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْتُ",
+    "offset": 0.1,
+    "duration": 1.8150794
+   }
+  ]
+ },
+ "out/MaryamNeural_fhmt_nodiac.mp3": {
+  "text": "ما فهمت",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "ما فهمت",
+    "offset": 0.1,
+    "duration": 1.8150794
+   }
+  ]
+ },
+ "out/MaryamNeural_fhmt_comma.mp3": {
+  "text": "مَا فَهِمْت،",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْت،",
+    "offset": 0.1,
+    "duration": 1.8415345
+   }
+  ]
+ },
+ "out/MaryamNeural_fhmt_excl.mp3": {
+  "text": "مَا فَهِمْت!",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْت!",
+    "offset": 0.1,
+    "duration": 1.854762
+   }
+  ]
+ },
+ "out/MaryamNeural_fhmt_next_ya.mp3": {
+  "text": "مَا فَهِمْت يَا",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْت يَا",
+    "offset": 0.1,
+    "duration": 2.1060848
+   }
+  ]
+ },
+ "out/MaryamNeural_fhmt_next_wa.mp3": {
+  "text": "مَا فَهِمْت وَاللّٰه",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "مَا فَهِمْت وَاللّٰه",
+    "offset": 0.1,
+    "duration": 2.1986774
+   }
+  ]
+ },
+ "out/MaryamNeural_wslt_plain.mp3": {
+  "text": "كُذ وَصَلْت",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْت",
+    "offset": 0.1,
+    "duration": 1.9208996
+   }
+  ]
+ },
+ "out/MaryamNeural_wslt_sukun.mp3": {
+  "text": "كُذ وَصَلْتْ",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْتْ",
+    "offset": 0.1,
+    "duration": 1.9208996
+   }
+  ]
+ },
+ "out/MaryamNeural_wslt_damma.mp3": {
+  "text": "كُذ وَصَلْتُ",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْتُ",
+    "offset": 0.1,
+    "duration": 1.8679895
+   }
+  ]
+ },
+ "out/MaryamNeural_wslt_nodiac.mp3": {
+  "text": "كذ وصلت",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كذ وصلت",
+    "offset": 0.1,
+    "duration": 1.9473546
+   }
+  ]
+ },
+ "out/MaryamNeural_wslt_comma.mp3": {
+  "text": "كُذ وَصَلْت،",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْت،",
+    "offset": 0.1,
+    "duration": 1.8944445
+   }
+  ]
+ },
+ "out/MaryamNeural_wslt_excl.mp3": {
+  "text": "كُذ وَصَلْت!",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْت!",
+    "offset": 0.1,
+    "duration": 1.8679895
+   }
+  ]
+ },
+ "out/MaryamNeural_wslt_next_ya.mp3": {
+  "text": "كُذ وَصَلْت يَا",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْت يَا",
+    "offset": 0.1,
+    "duration": 2.0928572
+   }
+  ]
+ },
+ "out/MaryamNeural_wslt_next_wa.mp3": {
+  "text": "كُذ وَصَلْت وَاللّٰه",
+  "bounds": [
+   {
+    "type": "SentenceBoundary",
+    "text": "كُذ وَصَلْت وَاللّٰه",
+    "offset": 0.1,
+    "duration": 2.1325398
+   }
+  ]
+ }
+}
