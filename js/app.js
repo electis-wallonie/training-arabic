@@ -113,6 +113,11 @@
     const u = new SpeechSynthesisUtterance(sayText(text).trim().replace(/[؟?!.،]*$/, (p) => (p || "") + " . "));
     u.lang = v ? v.lang : "ar-SA"; if (v) u.voice = v; u.rate = .8;
     speechSynthesis.cancel(); speechSynthesis.speak(u);
+    // Sur beaucoup de téléphones, la fin de l'audio est coupée quand la voix s'arrête.
+    // On enchaîne une 2e phrase muette : la coupure tombe sur elle, et la dernière lettre reste audible.
+    const pad = new SpeechSynthesisUtterance("، ، ، .");
+    pad.lang = u.lang; if (v) pad.voice = v; pad.volume = 0; pad.rate = 1;
+    speechSynthesis.speak(pad);
   }
   if ("speechSynthesis" in window) speechSynthesis.getVoices();
 
@@ -532,7 +537,7 @@
     <div class="badges">
       ${BADGES.map((b) => `<div class="badge ${S.badges.includes(b.id) ? "" : "locked"}"><div class="b-ic">${b.ic}</div><b>${b.name}</b><small>${b.desc}</small></div>`).join("")}
     </div>
-    <p class="foot">Contenu : Daftar At-Tabyeed, Livre 1 (Andalus Institute) · Progression sauvegardée sur cet appareil · <a href="#" id="reset">Réinitialiser</a></p>
+    <p class="foot">Contenu : Daftar At-Tabyeed, Livre 1 (Andalus Institute) · Progression sauvegardée sur cet appareil · <a href="#" id="reset">Réinitialiser</a> · version 7</p>
     `;
 
     app.querySelectorAll(".tab[data-tab]").forEach((b) => b.onclick = () => { sfx.tap(); S.tab = b.dataset.tab; save(); renderHome(); });
