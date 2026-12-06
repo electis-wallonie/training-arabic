@@ -22,7 +22,7 @@ jobs:
         with: { node-version: 20 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install edge-tts
+      - run: pip install edge-tts numpy && ffmpeg -version | head -1
       - run: node scripts/audio-list.js > /tmp/audio-list.json
       - run: python scripts/gen_audio.py /tmp/audio-list.json
       - name: Enregistrer les audios

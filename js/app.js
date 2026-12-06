@@ -542,7 +542,7 @@
     <div class="badges">
       ${BADGES.map((b) => `<div class="badge ${S.badges.includes(b.id) ? "" : "locked"}"><div class="b-ic">${b.ic}</div><b>${b.name}</b><small>${b.desc}</small></div>`).join("")}
     </div>
-    <p class="foot">Contenu : Daftar At-Tabyeed, Livre 1 (Andalus Institute) · Progression sauvegardée sur cet appareil · <a href="#" id="reset">Réinitialiser</a> · version 8</p>
+    <p class="foot">Contenu : Daftar At-Tabyeed, Livre 1 (Andalus Institute) · Progression sauvegardée sur cet appareil · <a href="#" id="reset">Réinitialiser</a> · version 9</p>
     `;
 
     app.querySelectorAll(".tab[data-tab]").forEach((b) => b.onclick = () => { sfx.tap(); S.tab = b.dataset.tab; save(); renderHome(); });
