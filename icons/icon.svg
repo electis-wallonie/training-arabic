@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="171" fill="#CE1126"/>
-  <rect y="171" width="512" height="170" fill="#FFFFFF"/>
-  <rect y="341" width="512" height="171" fill="#000000"/>
-  <circle cx="256" cy="256" r="118" fill="#5B3DF5" stroke="#FFFFFF" stroke-width="14"/>
-  <text x="256" y="300" text-anchor="middle" font-family="Amiri, 'DejaVu Sans', serif" font-weight="700" font-size="150" fill="#C6F432">ع</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 3">
+  <rect width="3" height="1" fill="#CE1126"/>
+  <rect y="1" width="3" height="1" fill="#FFFFFF"/>
+  <rect y="2" width="3" height="1" fill="#000000"/>
 </svg>
