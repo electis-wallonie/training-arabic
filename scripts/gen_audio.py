@@ -55,6 +55,9 @@ def cut_after_release(x, extra_start):
     return extra_start - 0.005
 
 async def synth(text, voice, path):
+    return await asyncio.wait_for(_synth(text, voice, path), timeout=45)   # jamais bloqué indéfiniment
+
+async def _synth(text, voice, path):
     c = edge_tts.Communicate(text, voice, rate="-10%", boundary="WordBoundary")
     bounds = []
     with open(path, "wb") as f:
