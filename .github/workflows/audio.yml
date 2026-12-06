@@ -1,0 +1,36 @@
+name: Générer les audios
+
+on:
+  push:
+    branches: [main]
+    paths: ["js/data.js", "js/phrases.js", "js/say.js", "scripts/**", ".github/workflows/audio.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install edge-tts
+      - run: node scripts/audio-list.js > /tmp/audio-list.json
+      - run: python scripts/gen_audio.py /tmp/audio-list.json
+      - name: Enregistrer les audios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add audio
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git commit -m "Audios générés automatiquement"
+          git pull --rebase origin main
+          git push

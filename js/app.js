@@ -89,35 +89,40 @@
   };
 
   // ---------- TTS ----------
-  // Adapte l'écriture dialectale pour la synthèse vocale (l'affichage ne change pas) :
-  // « با » détaché du verbe, voyelle ajoutée sur une première lettre sans voyelle, ه final → ة.
-  function sayText(t) {
-    return t.replace(/[\[\]…]/g, "")
-      .replace(/بَاتْأَخَّر/g, "بَا أَتْأَخَّر")
-      .replace(/بَاجِي/g, "بَا أَجِي")
-      .replace(/تْأَخَّرْت/g, "تَأَخَّرْت")
-      .replace(/(^|[\s،؟])شْ/g, "$1شُ")
-      .replace(/(^|[\s،؟])([\u0621-\u064A])\u0652/g, "$1$2\u0650")
-      .replace(/(\S+?)([\u064E\u0651]+)\u0647(?=$|[\s،؟!.])/g, (m, w, v) => (/^(ال|لِ)?ل/.test(w.replace(/[\u064B-\u0652]/g, "")) && /لل$/.test(w.replace(/[\u064B-\u0652]/g, "")) ? m : w + v + "\u0629")) // sauf « الله »
-      .replace(/[\/\-—]/g, " ")
-      // Soukoun explicite sur une consonne finale sans voyelle (ex. بَغَيْت → بَغَيْتْ) : la voix la prononce nettement.
-      .replace(/([بتثجحخدذرزسشصضطظعغفقكلمنه])(?=$|[\s،؟!.])/g, "$1\u0652");
-  }
+  const sayText = SAY.sayText;
   window.__sayText = sayText;
+  // ---------- Audio ----------
+  // 1) Fichiers MP3 générés (voix neuronale) si disponibles ; 2) sinon la voix de l'appareil.
+  const AUDIO_SET = new Set(window.AUDIO_FILES || []);
+  const player = new Audio();
+  player.preload = "auto";
+  let unlocked = false;
+  // iPhone : on « déverrouille » le lecteur au premier toucher, pour pouvoir jouer ensuite (mode Écoute).
+  const unlock = () => {
+    if (unlocked) return; unlocked = true;
+    player.src = "data:audio/wav;base64,UklGRnQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YVAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA=="; player.play().catch(() => {});
+  };
+  document.addEventListener("pointerdown", unlock, { once: true, capture: true });
+  document.addEventListener("touchstart", unlock, { once: true, capture: true });
+
   function speak(text) {
+    const id = SAY.audioId(text);
+    if (AUDIO_SET.has(id)) {
+      if ("speechSynthesis" in window) speechSynthesis.cancel();
+      player.pause(); player.src = `audio/${id}.mp3`; player.currentTime = 0;
+      player.play().catch(() => speakDevice(text));
+      return;
+    }
+    speakDevice(text);
+  }
+  function speakDevice(text) {
     if (!("speechSynthesis" in window)) return toast("La synthèse vocale n'est pas dispo sur ce navigateur");
     const voices = speechSynthesis.getVoices();
     const v = voices.find((x) => /^ar/i.test(x.lang));
     if (!v && voices.length) toast("Pas de voix arabe installée sur cet appareil 🤷");
-    // Point final + espace : laisse à la voix le temps de finir le dernier son (sinon certains moteurs le coupent).
-    const u = new SpeechSynthesisUtterance(sayText(text).trim().replace(/[؟?!.،]*$/, (p) => (p || "") + " . "));
+    const u = new SpeechSynthesisUtterance(sayText(text).trim() + " . ");
     u.lang = v ? v.lang : "ar-SA"; if (v) u.voice = v; u.rate = .8;
     speechSynthesis.cancel(); speechSynthesis.speak(u);
-    // Sur beaucoup de téléphones, la fin de l'audio est coupée quand la voix s'arrête.
-    // On enchaîne une 2e phrase muette : la coupure tombe sur elle, et la dernière lettre reste audible.
-    const pad = new SpeechSynthesisUtterance("، ، ، .");
-    pad.lang = u.lang; if (v) pad.voice = v; pad.volume = 0; pad.rate = 1;
-    speechSynthesis.speak(pad);
   }
   if ("speechSynthesis" in window) speechSynthesis.getVoices();
 
@@ -537,7 +542,7 @@
     <div class="badges">
       ${BADGES.map((b) => `<div class="badge ${S.badges.includes(b.id) ? "" : "locked"}"><div class="b-ic">${b.ic}</div><b>${b.name}</b><small>${b.desc}</small></div>`).join("")}
     </div>
-    <p class="foot">Contenu : Daftar At-Tabyeed, Livre 1 (Andalus Institute) · Progression sauvegardée sur cet appareil · <a href="#" id="reset">Réinitialiser</a> · version 7</p>
+    <p class="foot">Contenu : Daftar At-Tabyeed, Livre 1 (Andalus Institute) · Progression sauvegardée sur cet appareil · <a href="#" id="reset">Réinitialiser</a> · version 8</p>
     `;
 
     app.querySelectorAll(".tab[data-tab]").forEach((b) => b.onclick = () => { sfx.tap(); S.tab = b.dataset.tab; save(); renderHome(); });

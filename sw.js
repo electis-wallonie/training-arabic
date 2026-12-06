@@ -1,6 +1,6 @@
 // Service worker : permet d'utiliser l'app hors connexion.
-const CACHE = "tabyeed-v7";
-const FILES = ["./", "index.html", "css/style.css?v=7", "js/data.js?v=7", "js/phrases.js?v=7", "js/app.js?v=7",
+const CACHE = "tabyeed-v8";
+const FILES = ["./", "index.html", "css/style.css?v=8", "js/data.js?v=8", "js/phrases.js?v=8", "js/say.js?v=8", "audio/manifest.js?v=8", "js/app.js?v=8",
   "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png"];
 
 self.addEventListener("install", (e) => {
