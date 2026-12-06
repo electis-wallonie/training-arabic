@@ -1,0 +1,15 @@
+name: audio-exp
+on: { push: { branches: [audio-test], paths: ["exp.py", ".github/workflows/exp.yml"] } }
+permissions: { contents: write }
+jobs:
+  exp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install edge-tts && python -c "import edge_tts;print(edge_tts.__version__)"
+      - run: python exp.py
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add out && git commit -m "exp results" && git push
